@@ -4,28 +4,73 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy - Real Badminton VR</title>
+<link rel="icon" href="assets/logo_mark.svg">
+<link rel="canonical" href="https://badmintonvr.net/privacy.html">
 <style>
-:root{--bg:#f6f8fa;--card:#fff;--ink:#14212c;--soft:#51616e;--line:#dde4ea;--accent:#0b7a5b}
-@media (prefers-color-scheme:dark){:root{--bg:#0d151c;--card:#14202a;--ink:#e9f0f5;--soft:#a3b3c0;--line:#263541;--accent:#4fd1a5}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:760px;margin:0 auto;padding:48px 20px 72px}
-.game{color:var(--accent);font-weight:700;margin:0}
-h1{font-size:2.1rem;line-height:1.2;margin:4px 0 6px}
-h2{font-size:1.25rem;margin:36px 0 8px}
-p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:6px}
-.date{color:var(--soft)}
-.short{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:26px 0}
-.short p{margin:0}
-.wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:14px}
-table{border-collapse:collapse;width:100%;min-width:600px;font-size:.95rem}
-th,td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--line)}
-tr:last-child td{border-bottom:0}
-a{color:var(--accent)}
+@font-face {
+  font-family: Inter;
+  src: url(assets/inter.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: light dark;
+  --bg: #f6f8fa;
+  --card: white;
+  --ink: #14212c;
+  --soft: #51616e;
+  --line: #d7e2ea;
+  --accent: #006380;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #060e19;
+    --card: #102035;
+    --ink: #e9f0f5;
+    --soft: #acbbcc;
+    --line: #293e52;
+    --accent: #50d7f8;
+  }
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.65 Inter, sans-serif }
+.game { background: #060e19; padding: 20px; border-bottom: 1px solid #b0dcff29 }
+.game a, main { display: block; max-width: 810px; margin: auto }
+.game img { display: block; width: 190px; height: auto }
+main { padding: 42px 20px 72px }
+h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; letter-spacing: -.04em; margin: 0 0 8px }
+h2 { font-size: 1.375rem; letter-spacing: -.02em; margin: 36px 0 12px }
+p, ul { margin: 0 0 14px }
+ul, ol { padding-left: 24px }
+li { margin-bottom: 8px }
+.date { color: var(--soft); margin-bottom: 26px }
+.short, .wrap { background: var(--card); border: 1px solid var(--line); border-radius: 12px }
+.short { border-left: 4px solid var(--accent); padding: 18px 20px; margin: 26px 0 }
+.short p { margin: 0 }
+.wrap { overflow-x: auto; margin-bottom: 14px }
+table { border-collapse: collapse; width: 100%; font-size: 1rem }
+th, td { text-align: left; vertical-align: top; padding: 14px; border-bottom: 1px solid var(--line) }
+th { color: var(--accent) }
+tr:last-child td { border-bottom: 0 }
+a { color: var(--accent); overflow-wrap: anywhere }
+@media (max-width: 680px) {
+  main { padding-top: 30px }
+  .wrap { overflow: visible }
+  table, tbody, tr, td { display: block }
+  tr:first-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+  tr { padding: 16px; border-bottom: 1px solid var(--line) }
+  tr:last-child { border: 0 }
+  td { border: 0; padding: 0 }
+  td + td { margin-top: 10px }
+  td:nth-child(2)::before, td:nth-child(3)::before { display: block; color: var(--accent); font-weight: 650 }
+  td:nth-child(2)::before { content: "Why" }
+  td:nth-child(3)::before { content: "Is it kept?" }
+}
 </style>
 </head>
-<body><main>
-<p class="game">Real Badminton VR</p>
+<body>
+<header class="game"><a href="./index.html"><img src="assets/logo_horizontal.svg" width="190" height="38" alt="Real Badminton VR"></a></header>
+<main>
 <h1>Privacy Policy</h1>
 <p class="date">Last updated: 29 December 2026</p>
 
@@ -75,4 +120,11 @@ a{color:var(--accent)}
 
 <h2>Contact</h2>
 <p>Ghanshyam Vanol<br><a href="mailto:ghanshyamv101@gmail.com">ghanshyamv101@gmail.com</a></p>
-</main></body></html>
+</main>
+<script>
+// Until publication, avoid showing a broken mail link in local previews.
+for (const address of document.querySelectorAll('a[href^="mailto:"]')) {
+  if (address.textContent.includes('{{')) address.replaceWith('[public email added at publication]')
+}
+</script>
+</body></html>

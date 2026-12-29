@@ -1,4 +1,191 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Real Badminton VR</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;background:#0d151c;color:#e9f0f5;font:18px/1.6 system-ui,sans-serif;padding:20px;box-sizing:border-box}a{color:#4fd1a5}h1{margin:0}</style></head>
-<body><div><h1>Real Badminton VR</h1><p>A badminton game for Meta Quest. Website coming soon.</p><p><a href="privacy.html">Privacy Policy</a> &nbsp; <a href="mailto:ghanshyamv101@gmail.com">Contact</a></p></div></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060e19">
+  <title>Real Badminton VR — Coming Soon to Meta Quest</title>
+  <meta name="description" content="Play badminton on Meta Quest with realistic shuttle physics, online multiplayer, singles, doubles, and Ring Court. Watch the trailer and explore the courts.">
+  <meta property="og:title" content="Real Badminton VR — Coming Soon to Meta Quest">
+  <meta property="og:description" content="Watch the trailer, see the courts, and explore multiplayer and training in Real Badminton VR.">
+  <link rel="canonical" href="https://badmintonvr.net/">
+  <meta property="og:url" content="https://badmintonvr.net/">
+  <meta property="og:image" content="https://badmintonvr.net/assets/hero.jpg">
+  <link rel="icon" href="assets/logo_mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4a2 2 0 0 1 3-1.7l13 8a2 2 0 0 1 0 3.4l-13 8A2 2 0 0 1 5 20Z"/></symbol>
+    <symbol id="images" viewBox="0 0 24 24"><rect x="6" y="3" width="16" height="15" rx="2.5"/><path d="M2 7v12a2 2 0 0 0 2 2h13M6 15l4-4 3 3 4-5 5 5"/><circle cx="11" cy="7.5" r="1"/></symbol>
+    <symbol id="shuttle" viewBox="0 0 48 48">
+      <g transform="rotate(42 24 24)">
+        <path d="M17 32 10 9l4-4 5 3 5-4 5 4 5-3 4 4-7 23M19 8l2.5 22M29 8l-2.5 22M16 26h16"/>
+        <path d="M17 31h14v5a7 7 0 0 1-14 0zm0 4h14"/>
+      </g>
+      <path d="m4 27 6-6M4 19l11-11M21 44l6-6"/>
+    </symbol>
+    <symbol id="users" viewBox="0 0 48 48"><circle cx="19" cy="15" r="8"/><path d="M4 40v-3a9 9 0 0 1 9-9h12a9 9 0 0 1 9 9v3M33 7.5a8 8 0 0 1 0 15M37 28.5a9 9 0 0 1 7 9V40"/></symbol>
+    <symbol id="target" viewBox="0 0 48 48"><path d="M42 20a19 19 0 1 1-14-14M34.5 22a11 11 0 1 1-9-9M24 24 36 12m-2 2V8l7-6v6h6l-7 6Z"/><circle cx="24" cy="24" r="2"/></symbol>
+    <symbol id="headset" viewBox="0 0 48 48"><path d="M5 17l4-7c1-2 3-3 6-3h18c3 0 5 1 6 3l4 7M4 23a7 7 0 0 1 7-7h26a7 7 0 0 1 7 7v10a6 6 0 0 1-6 6h-5c-5 0-5-6-9-6s-4 6-9 6h-5a6 6 0 0 1-6-6Z"/><path d="M11 24v5m26-5v5"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a href="#overview" class="brand"><img src="assets/logo_horizontal.svg" width="202" height="40" alt="Real Badminton VR"></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#features">Features</a>
+        <a href="#modes">Game Modes</a>
+        <a href="#courts">Courts</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="platform" href="#platform"><img src="assets/meta.svg" width="32" height="32" alt="">Meta Quest</a>
+      <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section id="overview" aria-labelledby="title">
+      <div class="hero">
+        <img class="art" src="assets/hero.jpg" fetchpriority="high" width="1672" height="941" alt="">
+        <div class="wrap">
+          <p class="eyebrow launch">Coming soon</p>
+          <h1 id="title">Real<br>Badminton <em>VR</em></h1>
+          <p class="intro">Feel every drop, drive, and smash. Take on friends online or sharpen your game solo on Meta Quest.</p>
+          <div class="actions">
+            <a class="button primary" href="assets/trailer.mp4" id="watch"><svg aria-hidden="true"><use href="#play"/></svg>Watch Trailer</a>
+            <a class="button" href="assets/arena.webp" data-shot="arena"><svg aria-hidden="true"><use href="#images"/></svg>Screenshots</a>
+          </div>
+        </div>
+      </div>
+      <ul class="wrap highlights">
+        <li><svg aria-hidden="true"><use href="#shuttle"/></svg><div><strong>Realistic Physics</strong>True-to-life shuttle flight</div></li>
+        <li><svg aria-hidden="true"><use href="#users"/></svg><div><strong>Online Multiplayer</strong>Casual and ranked play</div></li>
+        <li><svg aria-hidden="true"><use href="#target"/></svg><div><strong>Training Modes</strong>Drills, serves, and targets</div></li>
+        <li><svg aria-hidden="true"><use href="#headset"/></svg><div><strong>Built for VR</strong>No PC required</div></li>
+      </ul>
+    </section>
+
+    <section class="wrap block split" id="features">
+      <div>
+        <p class="eyebrow">Features</p>
+        <h2>Feel every <em>shot</em></h2>
+        <div class="topics">
+          <details name="features" data-photo="physics" open>
+            <summary>Shuttle and racket physics</summary>
+            <p>Brush the shuttle over the tape or catch it on the frame. Your swing speed, racket angle, and point of contact shape the shot. The shuttle flips cork-first and slows as it flies.</p>
+          </details>
+          <details name="features" data-photo="net-shot">
+            <summary>Practice and instant replay</summary>
+            <p>Pick a landing spot for drills, set the feeder to mix drops and smashes, or chase targets for 60 seconds. Check your shot speed and replay the rally at one-tenth speed.</p>
+          </details>
+          <details name="features" data-photo="studio">
+            <summary>Player studio and controls</summary>
+            <p>Choose your look and kit, pick your racket hand, and fine-tune the grip angle. Adjust vibration to suit your swing.</p>
+          </details>
+        </div>
+      </div>
+      <a class="photo" href="assets/physics.webp" data-shot="physics">
+        <img src="assets/physics.webp" loading="lazy" width="1600" height="900" alt="Shuttle on the strings of a yellow racket">
+        <svg aria-hidden="true"><use href="#expand"/></svg>
+      </a>
+    </section>
+
+    <section class="wrap block" id="modes">
+      <p class="eyebrow">Game modes</p>
+      <h2>Pick your <em>match</em></h2>
+      <div class="modes">
+        <article>
+          <a class="photo" href="assets/smash.webp" data-shot="smash"><img src="assets/smash.webp" alt="A jump smash in the arena" width="1600" height="900" loading="lazy"><svg aria-hidden="true"><use href="#expand"/></svg></a>
+          <h3>Online multiplayer</h3>
+          <p>Invite a friend with a room code, jump into a quick match, or play ranked singles to climb the leaderboard. Turn on voice chat to talk between rallies.</p>
+        </article>
+        <article>
+          <a class="photo" href="assets/doubles.webp" data-shot="doubles"><img src="assets/doubles.webp" alt="A doubles player lunging for the shuttle" width="1600" height="900" loading="lazy"><svg aria-hidden="true"><use href="#expand"/></svg></a>
+          <h3>Singles and doubles</h3>
+          <p>Face an AI opponent or team up with an AI partner for doubles. Choose the difficulty and play to 11, 15, or 21 points.</p>
+        </article>
+        <article>
+          <a class="photo" href="assets/ring-beach.webp" data-shot="ring-beach"><img src="assets/ring-beach.webp" alt="A glowing ring in the beach net" width="1600" height="900" loading="lazy"><svg aria-hidden="true"><use href="#expand"/></svg></a>
+          <h3>Ring Court</h3>
+          <p>Aim through the opening in a tall net on a smaller court. Keep the rally going for as long as you can, or race the clock. The player with fewer drops wins.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap block" id="courts">
+      <p class="eyebrow">Courts</p>
+      <h2>Where will you <em>play?</em></h2>
+      <div class="courts">
+        <a class="photo" href="assets/arena-view.webp" data-shot="arena-view"><img src="assets/arena-view.webp" alt="Blue court under spotlights" width="1600" height="900" loading="lazy"><span>Arena</span><svg aria-hidden="true"><use href="#expand"/></svg></a>
+        <a class="photo" href="assets/hall.webp" data-shot="hall"><img src="assets/hall.webp" alt="A doubles match in a timber sports hall" width="1600" height="900" loading="lazy"><span>Hall</span><svg aria-hidden="true"><use href="#expand"/></svg></a>
+        <a class="photo" href="assets/beach.webp" data-shot="beach"><img src="assets/beach.webp" alt="A beach game by the ocean" width="1600" height="900" loading="lazy"><span>Beach</span><svg aria-hidden="true"><use href="#expand"/></svg></a>
+        <a class="photo" href="assets/stadium.webp" data-shot="stadium"><img src="assets/stadium.webp" alt="A player jumping in an outdoor stadium" width="1600" height="900" loading="lazy"><span>Stadium</span><svg aria-hidden="true"><use href="#expand"/></svg></a>
+      </div>
+    </section>
+
+    <section class="wrap block split" id="faq">
+      <div>
+        <p class="eyebrow">FAQ</p>
+        <h2>Before you <em>play</em></h2>
+      </div>
+      <div>
+        <details id="platform" open>
+          <summary>When and where can I play?</summary>
+          <p>Real Badminton VR is coming soon to Meta Quest. The game is designed for Quest 2, Quest 3, Quest 3S, and Quest Pro. No release date has been announced.</p>
+        </details>
+        <details>
+          <summary>Do I need a PC or a racket accessory?</summary>
+          <p>No. The game runs on your headset and uses your Quest controllers. Swing one as your racket and use the other to hold and toss the shuttle.</p>
+        </details>
+        <details>
+          <summary>How much room do I need?</summary>
+          <p>Set the play circle to fit your space. The AI aims within that circle, and you can use the thumbstick to move around the court. Leave room for your full swing.</p>
+        </details>
+        <details>
+          <summary>Can I play offline?</summary>
+          <p>Yes. Play against the AI, practice serves, or try free play on your own. Online matches and the ranked leaderboard need an internet connection.</p>
+        </details>
+        <details>
+          <summary>Can I play with a friend?</summary>
+          <p>Yes. Invite another player to a private one-on-one match using a six-digit code. You can also play over the same local Wi-Fi network. Doubles uses AI teammates and opponents.</p>
+        </details>
+        <details>
+          <summary>How can I track my progress?</summary>
+          <p>Compare your latest session with your all-time stats. Check your fastest smash, longest rally, win rate, and recent match results on your headset.</p>
+        </details>
+        <details>
+          <summary>Which languages does the game support?</summary>
+          <p>Menus are available in English, Brazilian Portuguese, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Russian, Simplified Chinese, Spanish, Traditional Chinese, and Vietnamese. You can hear umpire calls and commentary in 17 languages.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a href="#overview" class="brand"><img src="assets/logo_horizontal.svg" width="202" height="40" alt="Real Badminton VR"></a>
+      <span>Coming soon to Meta Quest</span>
+      <a href="privacy.html">Privacy Policy</a>
+      <a id="contact" href="mailto:ghanshyamv101@gmail.com">Contact</a>
+    </div>
+  </footer>
+
+  <dialog id="trailer" aria-label="Real Badminton VR trailer">
+    <form method="dialog"><button aria-label="Close trailer"><svg aria-hidden="true"><use href="#cross"/></svg></button></form>
+    <video controls playsinline preload="none" poster="assets/hero.jpg" src="assets/trailer.mp4"></video>
+  </dialog>
+  <dialog id="gallery" aria-label="Game screenshots">
+    <form method="dialog"><button aria-label="Close screenshots"><svg aria-hidden="true"><use href="#cross"/></svg></button></form>
+    <img id="slide" width="1600" height="900" alt="">
+    <div class="controls">
+      <button aria-label="Previous screenshot" id="previous"><svg aria-hidden="true"><use href="#next"/></svg></button>
+      <p aria-live="polite"></p>
+      <button aria-label="Next screenshot" id="forward"><svg aria-hidden="true"><use href="#next"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
